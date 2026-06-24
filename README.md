@@ -2,7 +2,14 @@
 
 Uma Single Page Application (SPA) desenvolvida em **Vue 3** que consome a API Oficial de Dados Abertos da Câmara dos Deputados. O objetivo do sistema é permitir a listagem, busca e o acompanhamento das despesas públicas declaradas pelos parlamentares.
 
-Este projeto foi desenvolvido como parte da **Atividade 2**.
+---
+
+## 🌐 Demonstração Online
+
+O projeto foi publicado e pode ser testado em tempo real sem a necessidade de instalar nada localmente. 
+
+👉 **[Clique aqui para acessar o Portal de Transparência ao Vivo](https://thaylss.github.io/portal-transparencia/)**
+
 
 ---
 
